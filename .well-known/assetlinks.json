@@ -1,0 +1,11 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.matiasmoranc.trax",
+    "sha256_cert_fingerprints": [
+      "10:E8:D1:41:29:85:39:2D:86:C0:45:06:72:E4:97:A6:F5:F7:40:73:16:09:2C:BF:4C:17:DA:AE:EF:74:77:DC",
+      "0C:EA:61:3B:DC:C4:ED:2A:D4:EA:C1:14:76:E4:AD:4D:01:4D:44:F1:6C:FE:48:06:67:28:10:F0:73:65:67:5B"
+    ]
+  }
+}]
